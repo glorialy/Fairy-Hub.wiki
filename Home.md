@@ -1,6 +1,6 @@
 Welcome to the Fairy-Hub wiki!
 How we start with .md  
-基本语法  
+.md文件的基本语法  
 http://www.jianshu.com/p/7872ccaddd0d  
 添加新Blog文章的步骤：  
 1. 建立新的branch
